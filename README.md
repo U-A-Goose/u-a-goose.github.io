@@ -8,6 +8,7 @@ This Quarto project publishes the U-A-Goose Software Engineering Research Group 
 - `cmput-663-winter-2027.qmd` contains the Winter 2027 CMPUT 663 course introduction and materials. Add published course resources here as they become available.
 - `publications.qmd` maintains Publications as a separate page.
 - `assets/site.css`, `assets/site.js`, and `assets/site-template.html` control the shared appearance, navigation behavior, and page template.
+- `index.qmd` sets `home-page: true` in its front matter. The page template uses it to tell the homepage from the other pages: on the homepage the group's name joins the floating header only after the page title has scrolled away.
 - Images and institutional logos are stored in `assets/images/`.
 
 Update the homepage directly when changing people, announcements, or admission information. Keep degree roles, joining dates, co-advisers, and admission requirements accurate.

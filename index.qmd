@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "U-A-Goose — GrOup Of Software Engineering"
+home-page: true
 description: "U-A-Goose at the University of Alberta studies trustworthy software engineering in the AI era. Meet our team and explore Fall 2027 opportunities."
 ---
 
