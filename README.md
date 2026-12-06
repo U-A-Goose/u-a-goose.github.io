@@ -4,7 +4,7 @@ This Quarto project publishes the U-A-Goose Software Engineering Research Group 
 
 ## Content and appearance
 
-- `index.qmd` is the maintenance entry point for the single-page homepage: research introduction, Course, News, Team, Join us, Community, and institutional support.
+- `index.qmd` is the maintenance entry point for the single-page homepage: research introduction, Course, News, Team, Join us, and institutional support.
 - `cmput-663-winter-2027.qmd` contains the Winter 2027 CMPUT 663 course introduction and materials. Add published course resources here as they become available.
 - `publications.qmd` maintains Publications as a separate page.
 - `assets/site.css`, `assets/site.js`, and `assets/site-template.html` control the shared appearance, navigation behavior, and page template.
@@ -33,7 +33,7 @@ Push reviewed source changes to `main`. The existing GitHub Actions workflow in 
 
 ## Compatible links
 
-Legacy page URLs remain available as redirects to the relevant homepage sections:
+Legacy page URLs remain available as redirects to the homepage, at the relevant section where one exists:
 
 | Existing URL | Destination |
 | --- | --- |
@@ -41,6 +41,6 @@ Legacy page URLs remain available as redirects to the relevant homepage sections
 | `openings.html` | `index.html#join` |
 | `vacancy.html` | `openings.html`, then `index.html#join` |
 | `research.html` | `index.html#about` |
-| `gallery.html` | `index.html#community` |
+| `gallery.html` | `index.html` (the Community section it led to has been removed) |
 
 The compatibility pages use `redirect-to` front matter, a clickable fallback link, and `search: false`. The shared page template supplies the redirect and canonical metadata. Keep the `vacancy.html` alias in `openings.qmd` so existing application links continue to work.

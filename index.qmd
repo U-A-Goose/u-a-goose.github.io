@@ -145,15 +145,5 @@ description: "U-A-Goose at the University of Alberta studies trustworthy softwar
       </div>
     </section>
 
-    <section id="community" class="page-section community-section" aria-labelledby="community-heading">
-      <div class="section-heading"><h2 id="community-heading">In the community</h2><span class="muted">2026 events</span></div>
-      <p class="section-intro">We help build research communities around software engineering, human-centered AI, and trustworthy code LLMs.</p>
-      <div class="events">
-        <article><div class="event-place">Edmonton <span>May 23–24, 2026</span></div><div><h3><a href="https://www.cser.ca/2026s/">CSER 2026 <span aria-hidden="true">↗</span></a></h3><p>University of Alberta · Spring meeting</p></div></article>
-        <article><div class="event-place">Montreal <span>FSE 2026</span></div><div><h3><a href="https://humanai4se.github.io/">HumanAISE 2026 <span aria-hidden="true">↗</span></a></h3><p>2nd Workshop on Human-Centered AI for Software Engineering</p></div></article>
-        <article><div class="event-place">Montreal <span>July 6, 2026</span></div><div><h3><a href="https://poisonedchalice.github.io/">Poisoned Chalice Competition 2026 <span aria-hidden="true">↗</span></a></h3><p>Co-located with FSE 2026</p></div></article>
-      </div>
-    </section>
-
     <section class="support" aria-labelledby="support-heading"><h2 id="support-heading">Funding &amp; <br>institutional support</h2><div class="support-logos"><a href="https://www.amii.ca/"><img src="assets/images/logos/amii.png" alt="Amii" loading="lazy"></a><a href="https://cifar.ca/"><img src="assets/images/logos/cifar.svg" alt="CIFAR" loading="lazy"></a><a href="https://www.ualberta.ca/en/index.html"><img src="assets/images/logos/ualberta.png" alt="University of Alberta" loading="lazy"></a><a href="https://nserc-crsng.canada.ca/en"><img src="assets/images/logos/nserc.svg" alt="NSERC" loading="lazy"></a></div></section>
 ```

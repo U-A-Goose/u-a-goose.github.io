@@ -211,17 +211,6 @@ h1 { font-size: 44px; letter-spacing: -1.4px; }
 .screening li p { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 0; }
 .screening-note { grid-column: 1/-1; margin: 20px 0 0; padding-top: 15px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 
-/* Community */
-.events { display: grid; gap: 18px; }
-.events article { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; }
-.event-place { font-size: 15px; color: var(--ink); }
-.event-place span { display: block; font-size: 13px; color: var(--muted); }
-.events h3 { font-size: 17px; font-weight: 600; margin-bottom: 2px; }
-.events h3 a { text-decoration: none; }
-.events h3 a:hover { text-decoration: underline; }
-.events h3 a span { font-size: 13px; font-weight: 400; }
-.events p { font-size: 14px; color: var(--muted); margin: 0; }
-
 /* Support: logos sit back in grey until hovered. */
 .support { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 30px; align-items: center; border-top: 1px solid var(--line); padding: 34px 0; }
 .support h2 { font-size: 14px; font-weight: 500; line-height: 1.6; color: var(--muted); }
@@ -382,7 +371,6 @@ main > h1 { font-size: clamp(28px, 4vw, 38px); letter-spacing: -.8px; margin: 40
   .openings-grid { grid-template-columns: 1fr; gap: 28px; }
   .screening { display: block; padding: 21px 19px 19px; margin-top: 32px; }
   .screening ol { grid-template-columns: 1fr; gap: 16px; margin-top: 20px; }
-  .events article { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; }
   .support { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 28px 0; }
   .support h2 br { display: none; }
   .support-logos { gap: 18px; }
@@ -420,15 +408,9 @@ main > h1 { font-size: clamp(28px, 4vw, 38px); letter-spacing: -.8px; margin: 40
 @media (max-width: 560px) {
   .people-grid.two, .people-grid.four { grid-template-columns: 1fr; }
 }
-/* Narrow phones: the links draw closer so all four still fit. */
-@media (max-width: 400px) {
-  .site-header nav a { padding: 0 10px; }
-}
-@media (max-width: 370px) {
+/* The narrowest phones: the links draw closer so they still fit beside the goose. */
+@media (max-width: 340px) {
   .site-header nav a { padding: 0 8px; }
-}
-@media (max-width: 345px) {
-  .homepage .nav-track { justify-content: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
