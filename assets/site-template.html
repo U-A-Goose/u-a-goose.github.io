@@ -12,17 +12,42 @@ $if(redirect-to)$
   <meta http-equiv="refresh" content="0; url=$redirect-to$">
   <link rel="canonical" href="$redirect-to$">
 $endif$
+$if(home-page)$
+  <link rel="stylesheet" href="assets/home.css?v=home-1">
+  <script src="assets/home.js?v=home-1" defer></script>
+$else$
   <script>document.documentElement.classList.add('js')</script>
 $for(css)$
   <link rel="stylesheet" href="$css$?v=20261206-glass">
 $endfor$
+  <script src="assets/site.js?v=20261206-glass" defer></script>
+$endif$
 $for(header-includes)$
   $header-includes$
 $endfor$
-  <script src="assets/site.js?v=20261206-glass" defer></script>
 </head>
 <body class="$if(home-page)$homepage$else$inner-page$endif$">
   <a class="skip-link" href="#main">Skip to content</a>
+$if(home-page)$
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <div class="masthead">
+        <a href="https://www.ualberta.ca/en/computing-science/index.html" class="institution"><img src="assets/images/logos/ualberta.png" width="125" height="31" alt="University of Alberta, Department of Computing Science"></a>
+        <a class="brand" href="index.html#about" data-section="about"><strong>U-A-Goose</strong><span>Software Engineering Research Group</span></a>
+      </div>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu <svg viewBox="0 0 22 16" width="21" height="16" aria-hidden="true"><path d="M1 3H21M1 13H21" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="index.html#about" data-section="about">About</a>
+        <a href="index.html#news" data-section="news">News</a>
+        <a href="index.html#research" data-section="research">Research</a>
+        <a href="index.html#people" data-section="people">People</a>
+        <a class="course-link" href="cmput-663-winter-2027.html">Course</a>
+        <a class="publications-link" href="publications.html">Publications</a>
+        <a href="index.html#join" data-section="join">Join us <span aria-hidden="true">↘</span></a>
+      </nav>
+    </div>
+  </header>
+$else$
   <div class="scroll-edge" aria-hidden="true"></div>
   <header class="site-header">
     <div class="header-inner wrap">
@@ -31,6 +56,7 @@ $endfor$
         <div class="nav-track">
           <span class="nav-lens" aria-hidden="true"></span>
           <a href="index.html#about" data-section="about">About</a>
+          <a href="index.html#research" data-section="research">Research</a>
           <a href="index.html#people" data-section="people">People</a>
           <a href="index.html#join" data-section="join">Join us</a>
           <a class="publications-link" href="publications.html">Publications</a>
@@ -38,6 +64,7 @@ $endfor$
       </nav>
     </div>
   </header>
+$endif$
 $for(include-before)$
 $include-before$
 $endfor$
