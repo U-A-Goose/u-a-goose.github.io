@@ -1,7 +1,7 @@
 ---
 title: "Research"
 search: false
-redirect-to: "index.html#about"
+redirect-to: "index.html#research"
 ---
 
-Our research introduction is on the homepage. [Read about our research](index.html#about).
+Our research introduction is on the homepage. [Read about our research](index.html#research).

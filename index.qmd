@@ -14,7 +14,6 @@ description: "U-A-Goose at the University of Alberta studies trustworthy softwar
             <h1 id="page-title">U-A-Goose</h1>
             <p class="subtitle goose-acronym"><strong>G</strong>r<strong>O</strong>up <strong>O</strong>f <strong>S</strong>oftware <strong>E</strong>ngineering</p>
           </div>
-          <img class="goose" src="assets/images/coding_goose_1.png" alt="Our coding goose mascot" width="160" height="160">
         </div>
         <div class="research-text">
           <p>We study trustworthy software engineering in the AI era, asking:</p>
@@ -27,7 +26,7 @@ description: "U-A-Goose at the University of Alberta studies trustworthy softwar
           <p>For UofA students interested in doing research with us, <strong>we strongly recommend taking this course</strong>.</p>
         </section>
       </div>
-      <aside class="news" aria-labelledby="news-heading">
+      <aside id="news" class="news" aria-labelledby="news-heading">
         <h2 id="news-heading">News</h2>
         <div class="news-scroll" tabindex="0" role="region" aria-label="All group news, scroll for older updates"><ol><li><time datetime="2026-11">2026.11</time><div>Yuyang wins the <strong>Best Poster Award</strong> from CSER 2026.</div></li>
 <li><time datetime="2026-10">2026.10</time><div>Three papers have been accepted to <strong>ICSE 2027</strong>.</div></li>
@@ -49,6 +48,43 @@ description: "U-A-Goose at the University of Alberta studies trustworthy softwar
 <li><time datetime="2025-09">2025.09</time><div>Our paper wins the prestigious <strong>2024 IEEE Computer Society Best Paper Award</strong> (1 out of 183).</div></li>
 <li><time datetime="2025-09">2025.09</time><div>Dr. Zhou Yang officially joins the University of Alberta as an Assistant Professor and becomes an <strong>Amii Fellow</strong>.</div></li></ol></div>
       </aside>
+    </section>
+
+    <section id="research" aria-labelledby="research-heading">
+      <header class="research-intro">
+        <h2 id="research-heading">Our research</h2>
+        <p>We work on problems affecting the software systems people rely on today. We are also curious about the future of software engineering. How will AI change the way we build and maintain software? And what role will software itself play in the future of AI?</p>
+      </header>
+      <div class="projects">
+        <article class="project" id="open-source" aria-labelledby="quality-title">
+          <h3 id="quality-title">Assuring the Quality of Open-Source Software</h3>
+          <img class="project-image" alt="LLMs generate API code, program analysis traces data flow, and formal methods check API contracts. Windows apps can run on Linux through Wine or Proton, and selected Android apps can run on HarmonyOS through DroiTong. Automated tests compare expected and observed behavior and flag potential bugs." src="assets/images/research/platform-compatibility.svg" width="288" height="134">
+          <div class="direction-text">
+            <p>Much of modern computing depends on open-source software. Even in systems that have undergone decades of development and testing, new bugs continue to surface. We develop automated techniques to find, diagnose, and fix these bugs. Our current research focuses on operating system compatibility layers and related components (e.g., Wine, Proton, and DXVK), compilers (e.g., GCC and rustc), and other widely used open-source software such as Vim.</p>
+            <p>For example, to run Windows applications on Linux, Wine developers need to reimplement a large number of Windows APIs, often reproducing behaviors that are poorly documented or entirely undocumented. We built <strong>WineBench</strong> to evaluate how well large language models can reimplement these APIs.</p>
+            <p>We have also applied our automated testing techniques to real-world open-source systems, discovering and reporting previously unknown bugs, including GCC #120757, rustc #142863, and rustc #139305.</p>
+          </div>
+        </article>
+
+        <article class="project" id="physical-world" aria-labelledby="world-title">
+          <h3 id="world-title">Code as a Representation of the Physical World</h3>
+          <img class="project-image" alt="Robot A cannot see cart 17 behind it. Robot B detects the cart and updates its scene with a Cart object. B tells A, which updates its occupancy grid from UNKNOWN to OCCUPIED." src="assets/images/research/shared-observation.svg" width="288" height="134">
+          <div class="direction-text">
+            <p>Humans build mental models of the physical world and use them to reason, make predictions, and decide how to act. Could AI systems use code in much the same way? Imagine a robot that represents its surroundings as a program, updates the program as its environment changes, and executes it to predict the consequences of different actions.</p>
+            <p>Such a program might need to evolve several times a second. When software evolves faster than human developers can keep up with, how can we automatically generate, maintain, and verify it? Would traditional software engineering methods still apply?</p>
+          </div>
+        </article>
+
+        <article class="project" id="trustworthy-ai" aria-labelledby="trust-title">
+          <h3 id="trust-title">Trustworthy AI for Software Engineering</h3>
+          <img class="project-image" alt="A coding agent submits a patch for testing and review. A failed check sends it back for revision. The goal is a reliable release. Dashed arrows show prompt injection and model backdoors affecting the agent, and private code leaking to external services." src="assets/images/research/agent-loop.svg" width="288" height="134">
+          <div class="direction-text">
+            <p>As AI systems move from helping developers write code to carrying out software engineering tasks autonomously, how much can we trust them?</p>
+            <p>We study the security, privacy, and reliability of AI systems for software development and explore ways to improve these properties. For example, a seemingly reliable code model may harbor a hidden backdoor that causes it to generate incorrect or even harmful code under certain conditions. When AI-generated code controls robots, the consequences can extend into the physical world.</p>
+            <p>We also investigate how to protect sensitive information during AI-assisted software development and how to run code models efficiently on local hardware while preserving their capabilities.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section id="people" class="page-section" aria-labelledby="people-heading">
